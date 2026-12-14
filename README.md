@@ -11,7 +11,7 @@
 ## 👋 Info
 
 - **이름** : 임다현 (Dahyun Lim)
-- **학력** : 서경대학교 소프트웨어학과 (2023.03 ~ 2027.08 졸업 예정)
+- **학력** : 서경대학교 소프트웨어학과 (2023.03 – 2027.08 졸업 예정)
 - **Location** : Seoul, South Korea
 
 ## 🌐 Socials
@@ -70,40 +70,46 @@
 
 ## 💼 Work Experience
 
-- **(주)멋쟁이사자처럼 글로벌사업운영부(Global Division)** - 프리랜서 (2026.04), 계약직 (2026.06 ~ 현재)
+- **(주)멋쟁이사자처럼 글로벌사업운영부(Global Division)** - 프리랜서 (2026.04), 계약직 (2026.06 – 현재)
   - 과기정통부와 NIPA의 국가사업 K-Tech Pioneers(KTP) 선정팀 20개 팀 운영
   - KTP 운영 통합 플랫폼을 문제 정의부터 개발, 배포, 운영까지 **전담** (실사용자 81명+)
-    - 문의 응답 평균 7~14일에서 **2.2일**로, 제출 확인과 보완 요청 하루 3~4시간에서 **10분 이내**로
+    - 평균 7–14일 걸리던 문의 응답을 **2.2일**로, 하루 3–4시간 걸리던 제출 확인과 보완 요청을 **10분 이내**로
   - 선정팀 가이드북, 수요기업 공유페이지, 모집 공고 카드뉴스 기획과 제작
   - 📰 사업 기사: [조선비즈 (오리엔테이션)](https://biz.chosun.com/industry/business-venture/2026/07/10/XUMJNJEBABGLRLX4UHDIHVUEJE/), [이데일리 (오리엔테이션)](https://www.edaily.co.kr/News/Read?newsId=04637926645513208&mediaCodeNo=257), [매일경제 (Demo Day)](https://www.mk.co.kr/news/it/12233700)
-- **(주)WIT GLOBAL** - 키오스크 기획 및 디자인 외주 (2025.11 ~ 2026.02)
+- **(주)WIT GLOBAL** - 키오스크 기획 및 디자인 외주 (2025.11 – 2026.02)
   - 키오스크 UI/UX **총 106개 화면** 설계·디자인, 관리자 페이지 구조 기획
-- **(주)제로투원** - 마케팅 및 사무행정 계약직 (2022.12 ~ 2023.06)
+- **(주)제로투원** - 마케팅 및 사무행정 계약직 (2022.12 – 2023.06)
 
 ## 🚀 Projects
 
-| 프로젝트 | 기간 | 역할 | 결과 | 저장소 |
-|---|---|---|---|---|
-| **K-Tech Pioneers 운영 플랫폼** 국가사업 선정팀 20개 팀 운영 통합 플랫폼 | 2026.06 ~ 현재 | PM, 기획, 개발 (1인 전담) | 실사용자 81명+, 문의 응답 평균 2.2일 | 비공개 ([ktp-dashboard.site](https://ktp-dashboard.site/)) |
-| **KTP 행사 RSVP 사이트** PRE-DEMO DAY, DEMO DAY, 사업설명회 참석 신청 | 2026.11 ~ 2026.12 | 기획, 개발 | 행사 4개 신청 페이지 | [ktp-rsvp](https://github.com/Ktech-Pioneers/ktp-rsvp) |
-| **KTP 피치 타이머** 네트워킹 데이 3분 피칭 타이머 | 2026.09 | 개발 | | [ktp-pitch-timer](https://github.com/Ktech-Pioneers/ktp-pitch-timer) |
-| **당당** 임신성 당뇨 임신부를 위한 기록 앱 | 2026.11 ~ 2026.12 | PM, AI, Infra (2인 팀) | [dang-dang.site](https://dang-dang.site) | [dangdang-2026](https://github.com/dangdang-2026) ([BE](https://github.com/dangdang-2026/dangdang-be), [AI](https://github.com/dangdang-2026/dangdang-ai), [Landing](https://github.com/dangdang-2026/dangdang-landing)) |
-| **SMAP** 360° 캠퍼스 길찾기 | 2026.10 ~ 2026.11 | PO, 기획, 디자인, 360° 데이터 (4인 팀) | 교내 연합 공모전 **우수상** | [sku-smap](https://github.com/sku-smap), [smap_test](https://github.com/dahyun0423/smap_test) |
-| **혼자옵서예 필드킷** 아동 돌봄공백, 통학안전 현장 인터뷰 도구 (Global CORE) | 2026.09 | 기획, 개발 | | [globalcore_sai](https://github.com/dahyun0423/globalcore_sai) |
-| **나홀로법에** 나홀로 소송인을 위한 AI 법률 지원 | 2026.03 ~ 2026.11 | PM, 기획, UI/UX, QA (5인 팀) | 한이음 중간평가 우수팀, KIPS 논문 게재, 프로그램 저작권 등록 | [hanium-sololaw](https://github.com/hanium-sololaw), [naholoLaw_Test](https://github.com/dahyun0423/naholoLaw_Test) |
-| **2026 대동제** 테이블 QR 주문 서비스 | 2026.04 ~ 2026.05 | 공동 총괄, PO, 현장 운영 | 사용자 4.9천 명, 교내 장학금 | [festival-fe](https://github.com/LikeLion-SKU/festival-fe), [festival-be](https://github.com/LikeLion-SKU/festival-be) |
-| **멋사 서경대 홈페이지** | 2025.12 ~ 2026.02 | 프로젝트 총괄, 백엔드 | [skulikelion.com](https://skulikelion.com) | [homepage-fe](https://github.com/LikeLion-SKU/homepage-fe), [homepage-be](https://github.com/LikeLion-SKU/homepage-be) |
-| **GMS** 졸업 요건 분석 서비스 | 2025.12 | 백엔드 | | [gms-be](https://github.com/crawling-sku/gms-be), [firefly-be](https://github.com/crawling-sku/firefly-be) |
-| **실버나비** 어르신과 복지시설을 잇는 플랫폼 | 2025.10 ~ 2025.11 | PM, 팀 리더 (6인 팀) | Tech for All **장려상** | [line4thon-SilverNavi](https://github.com/line4thon-SilverNavi) |
-| **피클(PickL)** 식재료 가격 비교 | 2025.07 ~ 2025.08 | PM, 팀 리더 (5인 팀) | 중앙 해커톤 247팀 중 **상위 10%** | [TEAMPICKL](https://github.com/TEAMPICKL) |
-| **SGV** 영화 예매 웹서버 프로젝트 | 2025.05 ~ 2025.07 | 개발 | Spring 전환 | [WebServerProject](https://github.com/dahyun0423/WebServerProject), [SGVProject_spring](https://github.com/dahyun0423/SGVProject_spring) |
-
-### 📒 Study
-
-- 멋쟁이사자처럼 14기 세션: [likelion14_frontend](https://github.com/dahyun0423/likelion14_frontend), [likelion14_backend](https://github.com/dahyun0423/likelion14_backend), [introduceMe](https://github.com/dahyun0423/introduceMe)
-- 멘토멘티: [Mentor_Mentee](https://github.com/dahyun0423/Mentor_Mentee)
-- Docker 실습: [-docker-last](https://github.com/dahyun0423/-docker-last)
-- 알고리즘 (백준): [Coding_Test](https://github.com/dahyun0423/Coding_Test), [newCodingTest](https://github.com/dahyun0423/newCodingTest)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="./assets/ktp.jpg" width="100%" alt="K-Tech Pioneers 운영 플랫폼"/>
+      <h3>K-Tech Pioneers 운영 플랫폼</h3>
+      <p>국가사업 선정팀 20개 팀의 증빙 제출과 문의를 한곳에서 처리하는 운영 통합 플랫폼</p>
+      <p><b>2026.06 – 현재</b><br/>PM, 기획, 개발 (1인 전담)</p>
+      <p>👥 실사용자 81명+<br/>💬 문의 응답 평균 2.2일</p>
+      <p>🔗 <a href="https://ktp-dashboard.site/">ktp-dashboard.site</a> (저장소 비공개)</p>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./assets/dangdang.jpg" width="100%" alt="당당"/>
+      <h3>당당</h3>
+      <p>임신성 당뇨 진단을 받은 임신부가 병원 기준대로 측정, 기록, 진료 준비를 이어 가게 돕는 기록 앱</p>
+      <p><b>2026.11 – 2026.12</b><br/>PM, AI, Infra (2인 팀)</p>
+      <p>🍚 한식 155종 음식 사진 분류 AI<br/>📄 A4 한 장 진료 리포트</p>
+      <p>🔗 <a href="https://dang-dang.site">dang-dang.site</a><br/>📦 <a href="https://github.com/dangdang-2026">dangdang-2026</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./assets/smap.jpg" width="100%" alt="SMAP"/>
+      <h3>SMAP</h3>
+      <p>지도로는 전하기 어려운 층과 통로를 360° 사진으로 한 단계씩 안내하는 캠퍼스 길찾기</p>
+      <p><b>2026.10 – 2026.11</b><br/>PO, 기획, 디자인, 360° 데이터 (4인 팀)</p>
+      <p>🏆 교내 연합 공모전 우수상<br/>📸 360° 사진 232장 분류</p>
+      <p>📦 <a href="https://github.com/sku-smap">sku-smap</a></p>
+    </td>
+  </tr>
+</table>
 
 ## 🏆 Awards
 
@@ -120,18 +126,12 @@
 
 ## 🦁 Activities
 
-## 2026
-- 서경대학교 멋쟁이사자처럼 14기 - **부대표 / PO 파트 운영진**
-  - 2026 대동제 축제 페이지 **기획과 운영 총괄** (테이블 QR 주문 시스템 도입, 사용자 약 4.9천 명, 조회수 7.2만 회)
-  - 서비스 기여를 인정받아 **교내 장학금** 수혜
-- 멋사대학 중앙운영단 - **미디어팀 팀장** (2026.03 ~ 2026.12), 미디어팀 **우수팀 선정**
-- 멋사 0기 서포터즈 우수자 선정 (2026.06 ~ 2026.07)
-
-## 2025
-- 서경대학교 멋쟁이사자처럼 13기 - **PM 파트 운영진**
-  - 교내 해커톤 기획·운영 주도
-  - 멋쟁이사자처럼 중앙 해커톤 (247개 팀) **상위 10%**, 본선 1차 피칭 진출
-  - 트렌디톤, 4호선톤 등 연합 해커톤 참여
+| 기간 | 활동 | 주요 내용 |
+|:---:|---|---|
+| 2026.01 – 현재 | **서경대 멋쟁이사자처럼 14기**<br/>부대표, PO 파트 운영진 | 🎪 2026 대동제 축제 페이지 기획과 운영 총괄<br/>테이블 QR 주문 도입, 사용자 약 4.9천 명, 조회수 7.2만 회<br/>🎓 서비스 기여를 인정받아 교내 장학금 수혜 |
+| 2026.03 – 2026.12 | **멋사대학 중앙운영단**<br/>미디어팀 팀장 | 📱 전국 80개 대학 공식 인스타그램 콘텐츠 총괄<br/>🏅 미디어팀 우수팀 선정 |
+| 2026.06 – 2026.07 | **멋쟁이사자처럼 0기 서포터즈** | 🏅 우수 활동자 선정 |
+| 2025.01 – 2025.12 | **서경대 멋쟁이사자처럼 13기**<br/>PM 파트 운영진 | 🧭 교내 해커톤 기획과 운영 주도<br/>🚀 중앙 해커톤 247개 팀 중 상위 10%, 본선 1차 피칭 진출<br/>🤝 트렌디톤, 4호선톤 등 연합 해커톤 참여 |
 
 <br/>
 
