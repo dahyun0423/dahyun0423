@@ -90,7 +90,6 @@
       <p>국가사업 선정팀 20개 팀의 증빙 제출과 문의를 한곳에서 처리하는 운영 통합 플랫폼</p>
       <p><b>2026.06 – 현재</b><br/>PM, 기획, 개발 (1인 전담)</p>
       <p>👥 실사용자 81명+<br/>💬 문의 응답 평균 2.2일</p>
-      <p>🔗 <a href="https://ktp-dashboard.site/">ktp-dashboard.site</a> (저장소 비공개)</p>
     </td>
     <td width="33%" valign="top">
       <img src="./assets/dangdang.jpg" width="100%" alt="당당"/>
