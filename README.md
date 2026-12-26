@@ -72,7 +72,7 @@
 
 - **(주)멋쟁이사자처럼 글로벌사업운영부(Global Division)** - 프리랜서 (2026.04), 계약직 (2026.06 – 현재)
   - 과기정통부와 NIPA의 국가사업 K-Tech Pioneers(KTP) 선정팀 20개 팀 운영
-  - KTP 운영 통합 플랫폼을 문제 정의부터 개발, 배포, 운영까지 **전담** (실사용자 81명+)
+  - KTP 운영 통합 플랫폼을 문제 정의부터 개발, 배포, 운영까지 **전담** (실사용자 96명+)
     - 평균 7–14일 걸리던 문의 응답을 **2.2일**로, 하루 3–4시간 걸리던 제출 확인과 보완 요청을 **10분 이내**로
   - 선정팀 가이드북, 수요기업 공유페이지, 모집 공고 카드뉴스 기획과 제작
   - 📰 사업 기사: [조선비즈 (오리엔테이션)](https://biz.chosun.com/industry/business-venture/2026/07/10/XUMJNJEBABGLRLX4UHDIHVUEJE/), [이데일리 (오리엔테이션)](https://www.edaily.co.kr/News/Read?newsId=04637926645513208&mediaCodeNo=257), [매일경제 (Demo Day)](https://www.mk.co.kr/news/it/12233700)
@@ -90,13 +90,14 @@
       <p>국가사업 선정팀 20개 팀의 증빙 제출과 문의를 한곳에서 처리하는 운영 통합 플랫폼</p>
       <p><b>2026.06 – 현재</b><br/>PM, 기획, 개발 (1인 전담)</p>
       <p>👥 실사용자 96명+<br/>💬 문의 응답 평균 2.2일</p>
+      
     </td>
     <td width="33%" valign="top">
       <img src="./assets/dangdang.jpg" width="100%" alt="당당"/>
       <h3>당당</h3>
       <p>임신성 당뇨 진단을 받은 임신부가 병원 기준대로 측정, 기록, 진료 준비를 이어 가게 돕는 기록 앱</p>
       <p><b>2026.11 – 2026.12</b><br/>PM, AI, Infra (2인 팀)</p>
-      <p>🍚 한식 155종 음식 사진 분류 AI<br/>📄 A4 한 장 진료 리포트</p>
+      <p>🏆 헥토 그룹 성과발표회 우수상<br/>🍚 한식 155종 음식 사진 분류 AI</p>
       <p>🔗 <a href="https://dang-dang.site">dang-dang.site</a><br/>📦 <a href="https://github.com/dangdang-2026">dangdang-2026</a></p>
     </td>
     <td width="33%" valign="top">
